@@ -76,7 +76,7 @@ export async function analyzeCareer(data: {
     Return only valid JSON, no markdown, no extra text.
   `;
 
-  const model = ai.getGenerativeModel({ model: "gemini-2.5-flash" });
+  const model = ai.getGenerativeModel({ model: "gemini-2.5-flash-lite" });
   const result = await model.generateContent(prompt);
   const text = result.response.text();
 
