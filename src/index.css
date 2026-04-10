@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Space Grotesk", ui-monospace, SFMono-Regular, monospace;
+
+  --color-surface: #0a1422;
+  --color-surface-container-low: #131c2a;
+  --color-surface-container-high: #212a39;
+  --color-surface-container-highest: #2c3545;
+  --color-surface-container-lowest: #050e1c;
+  --color-surface-bright: #313949;
+  --color-surface-dim: #0a1422;
+  --color-surface-variant: #2c3545;
+  
+  --color-primary: #2fd9f4;
+  --color-primary-container: #00b4cc;
+  --color-primary-fixed: #a2eeff;
+  --color-primary-fixed-dim: #2fd9f4;
+  
+  --color-secondary: #4fdbc8;
+  --color-secondary-container: #04b4a2;
+  --color-secondary-fixed: #71f8e4;
+  --color-secondary-fixed-dim: #4fdbc8;
+  
+  --color-tertiary: #ffb59e;
+  --color-tertiary-container: #f38764;
+  
+  --color-on-surface: #dae3f7;
+  --color-on-surface-variant: #bbcac6;
+  --color-on-primary: #00363e;
+  --color-on-secondary: #003731;
+  --color-on-secondary-container: #003f38;
+  
+  --color-outline: #859490;
+  --color-outline-variant: #3c4947;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+}
+
+.glass-panel {
+  @apply bg-surface-container-low/40 backdrop-blur-2xl border border-white/5;
+}
+
+.orbital-glow {
+  filter: drop-shadow(0 0 12px rgba(47, 217, 244, 0.5));
+}
+
+.text-glow {
+  text-shadow: 0 0 15px rgba(47, 217, 244, 0.3);
+}
+
+.premium-card {
+  @apply bg-surface-container-low/40 backdrop-blur-3xl border border-primary/10 transition-all duration-500;
+}
+
+.premium-card:hover {
+  @apply border-primary/30 shadow-[0_0_40px_-10px_rgba(47,217,244,0.15)];
+}
+
