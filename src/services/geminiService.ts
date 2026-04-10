@@ -1,4 +1,3 @@
-console.log("API KEY:", import.meta.env.VITE_GEMINI_API_KEY);
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
 const ai = new GoogleGenerativeAI(import.meta.env.VITE_GEMINI_API_KEY);
@@ -77,7 +76,7 @@ export async function analyzeCareer(data: {
     Return only valid JSON, no markdown, no extra text.
   `;
 
-  const model = ai.getGenerativeModel({ model: "gemini-1.5-flash" });
+  const model = ai.getGenerativeModel({ model: "gemini-2.0-flash" });
   const result = await model.generateContent(prompt);
   const text = result.response.text();
 
